@@ -1,0 +1,17 @@
+{
+  "name": "codecontext-sync",
+  "displayName": "CodeContext Sync",
+  "description": "Expose la sélection de code actuelle sur un port local",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {},
+  "dependencies": {
+    "http": "^0.0.1-security"
+  }
+}
